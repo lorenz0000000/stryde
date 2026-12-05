@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | STRYDE</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="account.css">
+    <link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <a href="index.html" aria-label="STRYDE Home">
+                <img src="images/logo.png" alt="STRYDE Logo">
+            </a>
+        </div>
+
+        <div class="header-search">
+            <input type="search" id="productSearch" placeholder="Search for gear..." aria-label="Search for gear">
+
+            <button type="button" id="searchButton" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="men.html">Men</a>
+            <a href="women.html">Women</a>
+            <a href="sports.html">Sports</a>
+            <a href="accessories.html">Accessories</a>
+        </nav>
+
+        <div class="cart-icon" id="cartToggle">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+
+        <a href="signup.html" class="user-icon" aria-label="User account">
+            <i class="fa-regular fa-user"></i>
+        </a>
+    </header>
+
+    <main class="contact-main">
+
+        <section class="contact-hero">
+            <p class="contact-breadcrumb">Home / Contact Us</p>
+
+            <h1>LET'S <span>CONNECT.</span></h1>
+
+            <p>Have questions, suggestions, or feedback? We'd love to hear from you.</p>
+        </section>
+
+        <section class="contact-layout">
+
+            <aside class="contact-information">
+
+                <h2>GET IN <span>TOUCH</span></h2>
+
+                <p>We're here to help you make the most of your STRYDE experience.</p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <h3>General Inquiries</h3>
+                        <p>Questions about our website and product collections.</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+
+                    <div>
+                        <h3>Product Assistance</h3>
+                        <p>Explore our buying guide for help choosing the right gear.</p>
+
+                        <a href="guide.html">Visit Buying Guide</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-comment-dots"></i>
+                    </div>
+
+                    <div>
+                        <h3>Feedback and Suggestions</h3>
+                        <p>Share your ideas for improving the STRYDE experience.</p>
+                    </div>
+                </div>
+
+                <div class="contact-note">
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <p>STRYDE is an academic website project. The contact form is for demonstration purposes only.</p>
+                </div>
+
+            </aside>
+
+            <section class="contact-form-section">
+
+                <h2>SEND A <span>MESSAGE</span></h2>
+
+                <p>Fill out the form below to share your inquiries or feedback.</p>
+
+                <form id="contactForm">
+
+                    <div class="contact-form-row">
+
+                        <div class="contact-field">
+                            <label for="fullName">Full Name</label>
+
+                            <input type="text" id="fullName" name="fullName"
+                                placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="email">Email Address</label>
+
+                            <input type="email" id="email" name="email"
+                                placeholder="Enter your email" required>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="subject">Subject</label>
+
+                        <select id="subject" name="subject" required>
+                            <option value="" disabled selected>Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="product">Product Inquiry</option>
+                            <option value="guide">Buying Guide Assistance</option>
+                            <option value="feedback">Website Feedback</option>
+                            <option value="technical">Technical Issue</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="contact-field">
+                        <label for="message">Message</label>
+
+                        <textarea id="message" name="message" rows="6"
+                            placeholder="Write your message here..."
+                            maxlength="1000" required></textarea>
+
+                        <p class="character-count" id="characterCount">
+                            0 / 1000 characters
+                        </p>
+                    </div>
+
+                    <button type="submit" class="contact-submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Send Message
+                    </button>
+
+                    <div id="formStatus" role="status" aria-live="polite"></div>
+
+                </form>
+
+            </section>
+
+        </section>
+
+        <section class="faq-section">
+
+            <div class="contact-heading">
+                <h2>FREQUENTLY ASKED <span>QUESTIONS</span></h2>
+
+                <p>Find quick answers to common questions about STRYDE.</p>
+            </div>
+
+            <div class="accordion" id="faqAccordion">
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqOne"
+                            aria-expanded="false"
+                            aria-controls="faqOne">
+
+                            How do I find the right sports equipment?
+
+                        </button>
+                    </h3>
+
+                    <div id="faqOne" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Visit our <a href="guide.html">Buying Guide</a>
+                            to explore equipment based on your preferred activity,
+                            experience level, and budget.
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqTwo"
+                            aria-expanded="false"
+                            aria-controls="faqTwo">
+
+                            How do I filter products by budget?
+
+                        </button>
+                    </h3>
+
+                    <div id="faqTwo" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Open any product collection and adjust the price
+                            range slider in the filter sidebar. You can also
+                            filter by category and sort products by price.
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqThree"
+                            aria-expanded="false"
+                            aria-controls="faqThree">
+
+                            Can I purchase products directly from STRYDE?
+
+                        </button>
+                    </h3>
+
+                    <div id="faqThree" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            STRYDE is an academic sports and fitness gear
+                            catalog. The shopping cart is a demonstration
+                            feature, and no actual purchases or payments
+                            are processed.
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqFour"
+                            aria-expanded="false"
+                            aria-controls="faqFour">
+
+                            How does the Personalized Gear Finder work?
+
+                        </button>
+                    </h3>
+
+                    <div id="faqFour" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            The Gear Finder uses your selected activity,
+                            experience level, and budget to display matching
+                            products from our sports equipment collection.
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqFive"
+                            aria-expanded="false"
+                            aria-controls="faqFive">
+
+                            What products are available in the catalog?
+
+                        </button>
+                    </h3>
+
+                    <div id="faqFive" class="accordion-collapse collapse"
+                        data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            STRYDE features 96 products across four main
+                            collections: Men, Women, Sports, and Accessories.
+                            These include activewear, footwear, sports
+                            equipment, and fitness essentials.
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact-cta">
+
+            <h2>KEEP <span>MOVING.</span></h2>
+
+            <p>Discover the right gear, find your strength.</p>
+
+            <a href="index.html" class="contact-button">
+                Back to Home
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="catalog-footer">
+        <p>© 2026 STRYDE. All rights reserved.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="active">Contact Us</a>
+            <a href="guide.html">Buying Guide</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="contact.js"></script>
+    <script src="account.js"></script>
+    <script src="cart.js"></script>
+
+</body>
+</html>
